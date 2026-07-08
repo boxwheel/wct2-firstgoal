@@ -1,0 +1,24 @@
+Stage,stage_class,n,wins,draws,losses,win_rate
+Final,knockout,18,11,1,6,0.6111111111111112
+First round,group,9,5,2,2,0.5555555555555556
+Group 1,group,54,37,9,8,0.6851851851851852
+Group 2,group,49,37,4,8,0.7551020408163265
+Group 3,group,51,38,6,7,0.7450980392156863
+Group 4,group,51,35,10,6,0.6862745098039216
+Group 5,group,5,2,2,1,0.4
+Group 6,group,12,6,2,4,0.5
+Group A,group,56,40,11,5,0.7142857142857143
+Group B,group,58,39,12,7,0.6724137931034483
+Group C,group,44,32,8,4,0.7272727272727273
+Group D,group,44,36,5,3,0.8181818181818182
+Group E,group,43,30,8,5,0.6976744186046512
+Group F,group,40,26,10,4,0.65
+Group G,group,27,19,5,3,0.7037037037037037
+Group H,group,29,22,5,2,0.7586206896551724
+Match for third place,knockout,15,11,0,4,0.7333333333333333
+Play-off for third place,knockout,1,1,0,0,1.0
+Preliminary round,group,8,5,0,3,0.625
+Quarter-finals,knockout,56,39,7,10,0.6964285714285714
+Round of 16,knockout,61,47,5,9,0.7704918032786885
+Semi-finals,knockout,33,24,4,5,0.7272727272727273
+Third place,knockout,2,2,0,0,1.0

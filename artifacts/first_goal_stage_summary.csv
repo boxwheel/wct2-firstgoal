@@ -1,0 +1,3 @@
+stage_class,n_matches_with_goal,first_goal_wins_scoreline,win_rate_scoreline,wilson95_low,wilson95_high,draw_after_first_goal,loss_after_first_goal,first_goal_advances_or_wins,advance_or_win_rate
+group,580,409,0.7051724137931035,0.6668122555438394,0.740832656279891,99,72,409,0.7051724137931035
+knockout,186,135,0.7258064516129032,0.6576141914342754,0.7848602844879639,17,34,143,0.7688172043010753

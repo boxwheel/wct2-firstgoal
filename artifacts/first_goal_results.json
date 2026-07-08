@@ -1,0 +1,57 @@
+{
+  "claim": "The abecklas 1930-2014 World Cup data does not support a clear group-vs-knockout difference in first-goal scoreline win rate.",
+  "registered_prior": "knockout > group, 60/40 low-confidence lean; candidate prior expected group 60-70% and knockout >=80%.",
+  "coverage": {
+    "dataset": "abecklas/fifa-world-cup",
+    "years": [
+      1930,
+      2014
+    ],
+    "matches_after_dedup": 836,
+    "scoreless_matches_excluded": 70,
+    "matches_with_first_goal": 766,
+    "note": "2018 and 2022 are not covered because the required MatchID-level goal events are not present in abecklas."
+  },
+  "data_validation": {
+    "event_score_mismatches_count": 0,
+    "event_score_mismatches_first20": []
+  },
+  "primary_scoreline_result": {
+    "group": {
+      "stage_class": "group",
+      "n_matches_with_goal": 580,
+      "first_goal_wins_scoreline": 409,
+      "win_rate_scoreline": 0.7051724137931035,
+      "wilson95_low": 0.6668122555438394,
+      "wilson95_high": 0.740832656279891,
+      "draw_after_first_goal": 99,
+      "loss_after_first_goal": 72,
+      "first_goal_advances_or_wins": 409,
+      "advance_or_win_rate": 0.7051724137931035
+    },
+    "knockout": {
+      "stage_class": "knockout",
+      "n_matches_with_goal": 186,
+      "first_goal_wins_scoreline": 135,
+      "win_rate_scoreline": 0.7258064516129032,
+      "wilson95_low": 0.6576141914342754,
+      "wilson95_high": 0.7848602844879639,
+      "draw_after_first_goal": 17,
+      "loss_after_first_goal": 34,
+      "first_goal_advances_or_wins": 143,
+      "advance_or_win_rate": 0.7688172043010753
+    },
+    "knockout_minus_group": 0.020634037819799778,
+    "knockout_minus_group_wald95_low": -0.05344144343611547,
+    "knockout_minus_group_wald95_high": 0.09470951907571502
+  },
+  "knockout_advancement_sensitivity": {
+    "knockout_minus_group_advancement_or_win_rate": 0.06364479050797178,
+    "reason": "For knockout penalty draws, Win conditions are used to count whether the first scorer advanced."
+  },
+  "verdict": {
+    "label": "REFUTED",
+    "why": "The observed scoreline direction matches the weak registered prior, but the effect is small and the 95% interval includes zero. Counting penalty advancement increases the knockout rate, but that sensitivity is not comparable to group-stage match wins and does not rescue the preregistered stage-difference claim.",
+    "surprising": false
+  }
+}
